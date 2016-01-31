@@ -3,7 +3,7 @@
 1. Create a GitHub account
 2. Fork your own copy of literacyapp-web to your own GitHub account
 3. Save the forked project (username/literacyapp-web) to your computer
-4. Install GitHub desktop
+4. Install [GitHub desktop](https://desktop.github.com)
 
 # Run application locally
 
