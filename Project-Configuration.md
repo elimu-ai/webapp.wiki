@@ -19,7 +19,7 @@ Then, to run the application, type:
     
     mvn install jetty:run
 
-Next, to access to application in your browser, go to [http://localhost:8080/literacyapp-webapp](http://localhost:8080/literacyapp-webapp)
+Next, to access the application in your browser, go to [http://localhost:8080/literacyapp-webapp](http://localhost:8080/literacyapp-webapp)
 
 # Test server
 
