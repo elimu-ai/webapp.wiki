@@ -11,11 +11,11 @@ To be able to compile and execute the web application locally, you will first ne
 * Java
 * Maven
 
-To run the application, go to the project's folder:
+Go to the project's folder:
 
     cd literacyapp-web
 
-Then, type:
+Then, to run the application, type:
     
     mvn install jetty:run
 
