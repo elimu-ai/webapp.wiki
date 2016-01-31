@@ -1,0 +1,31 @@
+# Download the project to your computer
+
+1. Create a GitHub account
+2. Fork your own copy of literacyapp-web to your own GitHub account
+3. Save the forked project (username/literacyapp-web) to your computer
+4. Install GitHub desktop
+
+# Run application locally
+
+To be able to compile and execute the web application locally, you will first need to install the following:
+* Java
+* Maven
+
+To run the application, go to the project's folder:
+
+    cd literacyapp-web
+
+Then, type:
+    
+    mvn install jetty:run
+
+Next, to access to application in your browser, go to [http://localhost:8080/literacyapp-webapp](http://localhost:8080/literacyapp-webapp)
+
+# Test server
+
+http://test.literacyapp.org
+
+
+# Prod server
+
+http://literacyapp.org
