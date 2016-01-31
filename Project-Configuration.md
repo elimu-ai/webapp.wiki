@@ -1,4 +1,4 @@
-# Download the project to your computer
+# Download project
 
 1. Create a GitHub account
 2. Fork your own copy of literacyapp-web to your own GitHub account
