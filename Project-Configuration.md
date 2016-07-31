@@ -17,7 +17,7 @@ Go to the project's folder:
 
 Then, to run the application, type:
     
-    mvn install jetty:run
+    mvn compile jetty:run
 
 Next, to access the application in your browser, go to [http://localhost:8080/literacyapp-webapp](http://localhost:8080/literacyapp-webapp)
 
