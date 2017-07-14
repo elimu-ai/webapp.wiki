@@ -1,8 +1,8 @@
 # Download project
 
 1. Create a GitHub account
-2. Fork your own copy of literacyapp-web to your own GitHub account
-3. Save the forked project (username/literacyapp-web) to your computer
+2. Fork your own copy of `webapp` to your own GitHub account
+3. Save the forked project (`username/webapp`) to your computer
 4. Install [GitHub desktop](https://desktop.github.com)
 
 # Run application locally
@@ -13,19 +13,19 @@ To be able to compile and execute the web application locally, you will first ne
 
 Go to the project's folder:
 
-    cd literacyapp-web
+    cd webapp
 
 Then, to run the application, type:
     
-    mvn compile jetty:run
+    mvn test jetty:run
 
-Next, to access the application in your browser, go to [http://localhost:8080/literacyapp-webapp](http://localhost:8080/literacyapp-webapp)
+Next, to access the application in your browser, go to [http://localhost:8080/webapp](http://localhost:8080/webapp)
 
 # Test server
 
-http://test.literacyapp.org
+http://test.elimu.ai
 
 
 # Prod server
 
-http://literacyapp.org
+http://elimu.ai
