@@ -23,10 +23,6 @@ Next, to access the application in your browser, go to [http://localhost:8080/we
 
 # Test server
 
-
-asdf
-asdf
-
 http://test.elimu.ai
 
 
