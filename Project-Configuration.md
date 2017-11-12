@@ -1,9 +1,6 @@
 # Download project
 
-1. Create a GitHub account
-2. Fork your own copy of `webapp` to your own GitHub account
-3. Save the forked project (`username/webapp`) to your computer
-4. Install [GitHub desktop](https://desktop.github.com)
+Clone `https://github.com/elimu-ai/webapp.git`
 
 # Run application locally
 
