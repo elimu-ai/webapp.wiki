@@ -26,3 +26,8 @@ http://test.elimu.ai
 # Prod server
 
 http://elimu.ai
+
+
+# Contributing guidelines
+
+For guidelines on how to work on issues, see https://github.com/elimu-ai/webapp/blob/master/CONTRIBUTING.md
